@@ -493,35 +493,34 @@ body.is-admin:not(.edit-mode) .text-edit-btn{display:none}
 
 
   <div class="wrap">
-    <section id="profil">
-      <div class="about">
-        <div class="about-main">
-        <div class="panel reveal d1">
-          <div class="about-flex">
-            <div>
-          <p data-i18n-html="aboutP1" data-text-key="aboutP1">Ich bin <strong>FakeFC</strong>. FC steht für FakeCats – zusammengeschrieben, mit großem F und großem C.</p>
-          <p data-i18n="aboutP2" data-text-key="aboutP2">Als Anime-Fan bin ich Atremaru, als Gamer FakeFC. Hier findest du meine Anime, meine Games und meine Minecraft-Galerie.</p>
-          <p class="berlin-line" data-text-key="berlinLine">030 · Berlin</p>
-            </div>
-          </div>
-        </div>
-        <div class="panel reveal d2">
-          <ul class="facts">
-            <li><span class="k" data-i18n="factName">Gamername</span><span class="v" data-text-key="factValName">FakeFC</span></li>
-            <li><span class="k" data-i18n="factAnimeName">Anime-Name</span><span class="v" data-text-key="factValAnimeName">Atremaru</span></li>
-            <li><span class="k" data-i18n="factChar">Lieblingscharakter</span><span class="v" data-text-key="factValChar">Naruto Uzumaki</span></li>
-            <li><span class="k" data-i18n="factAnime">Lieblingsanime</span><span class="v" data-text-key="factValAnime">Naruto &amp; Shippuden</span></li>
-            <li><span class="k" data-i18n="factGame">Favorite Game</span><span class="v" data-text-key="factValGame">Minecraft</span></li>
-            <li><span class="k" data-i18n="factPlace">Standort</span><span class="v" data-text-key="factValPlace">030 Berlin</span></li>
-          </ul>
-        </div>
-        </div>
-
+    <section id="top5">
+      <div class="section-head reveal">
+        <h2 data-i18n="top5Title" data-text-key="top5Title">Top 5 Anime</h2>
       </div>
+      <ol class="top5">
+        <li class="card first reveal">
+          <div class="cover swap"><span class="rank">#1</span><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20-dE6UHbFFg1A5.jpg" alt="Naruto Cover" loading="eager" fetchpriority="high" onerror="this.remove()"><img class="cover-b" src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1735-kGfVm0YqCPcu.png" alt="Naruto Shippuden Cover" loading="eager" fetchpriority="high" onerror="this.remove()"></div>
+          <div class="card-body"><h3>Naruto &amp; Shippuden</h3><p class="rating" aria-label="Bewertung 10"><strong>10</strong><span class="star" aria-hidden="true">★</span></p></div>
+        </li>
+        <li class="card reveal d1">
+          <div class="cover"><span class="rank">#2</span><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11061-y5gsT1hoHuHw.png" alt="Hunter x Hunter Cover" loading="lazy" onerror="this.remove()"></div>
+          <div class="card-body"><h3>Hunter x Hunter</h3><p class="rating" aria-label="Bewertung 9,9"><strong class="rating-num" data-de="9,9" data-en="9.9">9,9</strong><span class="star" aria-hidden="true">★</span></p></div>
+        </li>
+        <li class="card reveal d2">
+          <div class="cover"><span class="rank">#3</span><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1535-kUgkcrfOrkUM.jpg" alt="Death Note Cover" loading="lazy" onerror="this.remove()"></div>
+          <div class="card-body"><h3>Death Note</h3><p class="rating" aria-label="Bewertung 9,9"><strong class="rating-num" data-de="9,9" data-en="9.9">9,9</strong><span class="star" aria-hidden="true">★</span></p></div>
+        </li>
+        <li class="card reveal d3">
+          <div class="cover"><span class="rank">#4</span><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16498-buvcRTBx4NSm.jpg" alt="Attack on Titan Cover" loading="lazy" onerror="this.remove()"></div>
+          <div class="card-body"><h3>Attack on Titan</h3><p class="rating" aria-label="Bewertung 9,9"><strong class="rating-num" data-de="9,9" data-en="9.9">9,9</strong><span class="star" aria-hidden="true">★</span></p></div>
+        </li>
+        <li class="card reveal d4">
+          <div class="cover"><span class="rank">#5</span><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101348-msJS8z91mG0P.jpg" alt="Vinland Saga Cover" loading="lazy" onerror="this.remove()"></div>
+          <div class="card-body"><h3>Vinland Saga</h3><p class="rating" aria-label="Bewertung 9,9"><strong class="rating-num" data-de="9,9" data-en="9.9">9,9</strong><span class="star" aria-hidden="true">★</span></p></div>
+        </li>
+      </ol>
     </section>
-  </div>
 
-  <div class="wrap view" id="view-games" hidden>
     <section id="games">
       <div class="section-head reveal">
         <h2 data-i18n="gamesTitle" data-text-key="gamesTitle">Meine Games</h2>
@@ -549,6 +548,9 @@ body.is-admin:not(.edit-mode) .text-edit-btn{display:none}
         </li>
       </ol>
     </section>
+  </div>
+
+  <div class="wrap view" id="view-games" hidden>
     <section id="galerie">
       <div class="section-head reveal">
         <h2 data-i18n="galleryTitle" data-text-key="galleryTitle">Minecraft-Galerie</h2>

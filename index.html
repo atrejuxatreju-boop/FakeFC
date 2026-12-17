@@ -655,7 +655,8 @@ h1{background:linear-gradient(92deg,#d8f4ff 0%,var(--blue) 42%,#0e7fb0 78%,var(-
       </div>
       <div class="panel music-panel reveal">
         <audio id="music-player" controls preload="none" hidden></audio>
-        <p class="music-note" id="music-note" data-i18n="musicEmpty" data-text-key="musicEmpty">Noch keine Musik hinterlegt.</p>
+        <p class="music-note" id="music-note" data-i18n="musicEmpty" data-text-key="musicEmpty">♪ Noch keine Musik</p>
+        <p class="music-note" id="music-admin-hint" data-i18n="musicAdminHint" hidden>Als Admin kannst du in den Einstellungen eine Audio-URL hinterlegen.</p>
       </div>
     </section>
   </div>
@@ -782,7 +783,7 @@ h1{background:linear-gradient(92deg,#d8f4ff 0%,var(--blue) 42%,#0e7fb0 78%,var(-
   var dict = {
     de: {
       navIch:"Ich", monthTitle:"Anime des Monats", monthNote:"Mein Weihnachtsanime in diesem Monat.", monthAdminLabel:"Anime des Monats",
-      navGames:"Games", navGallery:"Galerie", navSocials:"Socials", navAnime:"Anime", navMusic:"Musik", animeTitle:"Anime", favCharLabel:"Favorite Character", favPokemonLabel:"Favorite Pokémon", favFemaleLabel:"Favorite Female Character", maomaoNote:"Aus The Apothecary Diaries.", settingsEditMode:"Text bearbeiten", socialDiscord:"Mein Discord-Server", galleryTitle:"Minecraft-Galerie", galleryUpload:"Screenshot hochladen", galleryEmptyTitle:"Noch keine Screenshots", galleryEmpty:"Hier kommen bald meine Minecraft-Screenshots hin.", musicTitle:"Musik", musicEmpty:"Noch keine Musik hinterlegt.", musicAdminLabel:"Musik-URL für den Player", musicSave:"Speichern", onlineSince:"Online:", seasonNone:"Keine Jahreszeit", narutoQuote:"„Ich gebe niemals auf.“", narutoNote:"Mein Lieblingscharakter.", shiggyNote:"Mein Lieblings-Pokémon.", factPlace:"Standort", gamesTitle:"Meine Games", settingsTitle:"Einstellungen", settingsLanguage:"Sprache", settingsTheme:"Farb-Theme", settingsBackground:"Hintergrundbild", settingsGlow:"Karten-Glow", settingsAnimations:"Animationen", settingsSeasonEffect:"Jahreszeiten-Effekt", settingsStrength:"Effekt-Stärke", settingsBgDark:"Hintergrund-Abdunklung", seasonLabel:"Jahreszeit für alle Besucher", seasonWinter:"Winter", seasonSpring:"Frühling", seasonSummer:"Sommer", seasonAutumn:"Herbst",
+      navGames:"Games", navGallery:"Galerie", navSocials:"Socials", navAnime:"Anime", navMusic:"Musik", animeTitle:"Anime", favCharLabel:"Favorite Character", favPokemonLabel:"Favorite Pokémon", favFemaleLabel:"Favorite Female Character", maomaoNote:"Aus The Apothecary Diaries.", settingsEditMode:"Text bearbeiten", socialDiscord:"Mein Discord-Server", galleryTitle:"Minecraft-Galerie", galleryUpload:"Screenshot hochladen", galleryEmptyTitle:"Noch keine Screenshots", galleryEmpty:"Hier kommen bald meine Minecraft-Screenshots hin.", musicTitle:"Musik", musicEmpty:"♪ Noch keine Musik", musicAdminHint:"Als Admin kannst du in den Einstellungen eine Audio-URL hinterlegen.", musicAdminLabel:"Musik-URL für den Player", musicSave:"Speichern", onlineSince:"Online:", seasonNone:"Keine Jahreszeit", narutoQuote:"„Ich gebe niemals auf.“", narutoNote:"Mein Lieblingscharakter.", shiggyNote:"Mein Lieblings-Pokémon.", factPlace:"Standort", gamesTitle:"Meine Games", settingsTitle:"Einstellungen", settingsLanguage:"Sprache", settingsTheme:"Farb-Theme", settingsBackground:"Hintergrundbild", settingsGlow:"Karten-Glow", settingsAnimations:"Animationen", settingsSeasonEffect:"Jahreszeiten-Effekt", settingsStrength:"Effekt-Stärke", settingsBgDark:"Hintergrund-Abdunklung", seasonLabel:"Jahreszeit für alle Besucher", seasonWinter:"Winter", seasonSpring:"Frühling", seasonSummer:"Sommer", seasonAutumn:"Herbst",
       statAnime:"Anime insgesamt", statDays:"Tage geschaut", statAvg:"Ø Bewertung", statManga:"Manga-Kapitel", aboutTitle:"Über mich",
       aboutP1:"Ich bin Atreju ~ FakeFC. FC steht für FakeCat (FC war ursprünglich ein Minecraft Duo Team bestehend aus mir, FakeFC und Cat_FC).",
       aboutP2:"Als Anime-Fan bin ich Atremaru, als Gamer FakeFC. Hier findest du meine Top-5-Anime, Games und meine Socials (und noch paar andere Sachen).",
@@ -796,7 +797,7 @@ close:"Schließen",
     },
     en: {
       navIch:"Me", monthTitle:"Anime of the month", monthNote:"My Christmas anime this month.", monthAdminLabel:"Anime of the month",
-      navGames:"Games", navGallery:"Gallery", navSocials:"Socials", navAnime:"Anime", navMusic:"Music", animeTitle:"Anime", favCharLabel:"Favorite Character", favPokemonLabel:"Favorite Pokémon", favFemaleLabel:"Favorite Female Character", maomaoNote:"From The Apothecary Diaries.", settingsEditMode:"Edit text mode", socialDiscord:"My Discord server", galleryTitle:"Minecraft Gallery", galleryUpload:"Upload screenshot", galleryEmptyTitle:"No screenshots yet", galleryEmpty:"My Minecraft screenshots will appear here soon.", musicTitle:"Music", musicEmpty:"No music set yet.", musicAdminLabel:"Music URL for the player", musicSave:"Save", onlineSince:"Online for", seasonNone:"No season", narutoQuote:"“I never give up.”", narutoNote:"My favorite character.", shiggyNote:"My favorite Pokémon.", factPlace:"Location", gamesTitle:"My Games", settingsTitle:"Settings", settingsLanguage:"Language", settingsTheme:"Color theme", settingsBackground:"Background image", settingsGlow:"Card glow", settingsAnimations:"Animations", settingsSeasonEffect:"Season effect", settingsStrength:"Effect strength", settingsBgDark:"Background dimming", seasonLabel:"Season for all visitors", seasonWinter:"Winter", seasonSpring:"Spring", seasonSummer:"Summer", seasonAutumn:"Autumn",
+      navGames:"Games", navGallery:"Gallery", navSocials:"Socials", navAnime:"Anime", navMusic:"Music", animeTitle:"Anime", favCharLabel:"Favorite Character", favPokemonLabel:"Favorite Pokémon", favFemaleLabel:"Favorite Female Character", maomaoNote:"From The Apothecary Diaries.", settingsEditMode:"Edit text mode", socialDiscord:"My Discord server", galleryTitle:"Minecraft Gallery", galleryUpload:"Upload screenshot", galleryEmptyTitle:"No screenshots yet", galleryEmpty:"My Minecraft screenshots will appear here soon.", musicTitle:"Music", musicEmpty:"♪ No music yet", musicAdminHint:"As admin, you can set an audio URL in the settings.", musicAdminLabel:"Music URL for the player", musicSave:"Save", onlineSince:"Online for", seasonNone:"No season", narutoQuote:"“I never give up.”", narutoNote:"My favorite character.", shiggyNote:"My favorite Pokémon.", factPlace:"Location", gamesTitle:"My Games", settingsTitle:"Settings", settingsLanguage:"Language", settingsTheme:"Color theme", settingsBackground:"Background image", settingsGlow:"Card glow", settingsAnimations:"Animations", settingsSeasonEffect:"Season effect", settingsStrength:"Effect strength", settingsBgDark:"Background dimming", seasonLabel:"Season for all visitors", seasonWinter:"Winter", seasonSpring:"Spring", seasonSummer:"Summer", seasonAutumn:"Autumn",
       statAnime:"Anime in total", statDays:"Days watched", statAvg:"Average score", statManga:"Manga chapters", aboutTitle:"About me",
       aboutP1:"I am Atreju ~ FakeFC. FC stands for FakeCat (FC was originally a Minecraft duo team consisting of me, FakeFC, and Cat_FC).",
       aboutP2:"As an anime fan I am Atremaru, as a gamer FakeFC. Here you will find my top 5 anime, games and my socials (and a few other things).",
@@ -923,7 +924,7 @@ function showView(name) {
   document.getElementById('admin-login-view').hidden = name !== 'login';
   document.getElementById('admin-setpass-view').hidden = name !== 'setpass';
 }
-function refreshAdminBadge(){const s=getSession();const admin=!!(s&&s.email===ADMIN_EMAIL);document.body.classList.toggle('is-admin',admin);document.getElementById('admin-link').textContent=admin?'Logout':'Admin';document.getElementById('admin-season').hidden=!admin;const ae=document.getElementById('admin-editmode');if(ae)ae.hidden=!admin;if(!admin)document.body.classList.remove('edit-mode');const ga=document.getElementById('gallery-admin');if(ga)ga.hidden=!admin;const am=document.getElementById('admin-music');if(am)am.hidden=!admin;const amo=document.getElementById('admin-month');if(amo)amo.hidden=!admin;if(typeof renderGallery==='function')renderGallery();}
+function refreshAdminBadge(){const s=getSession();const admin=!!(s&&s.email===ADMIN_EMAIL);document.body.classList.toggle('is-admin',admin);document.getElementById('admin-link').textContent=admin?'Logout':'Admin';document.getElementById('admin-season').hidden=!admin;const ae=document.getElementById('admin-editmode');if(ae)ae.hidden=!admin;if(!admin)document.body.classList.remove('edit-mode');const ga=document.getElementById('gallery-admin');if(ga)ga.hidden=!admin;const am=document.getElementById('admin-music');if(am)am.hidden=!admin;const amo=document.getElementById('admin-month');if(amo)amo.hidden=!admin;const mh=document.getElementById('music-admin-hint');if(mh)mh.hidden=!(admin&&document.getElementById('music-player').hidden);if(typeof renderGallery==='function')renderGallery();}
 function openAdmin() {
   const dlg = document.getElementById('admin-dialog');
   adminMsg("");
@@ -1033,31 +1034,50 @@ async function loadSeason(){
     const res=await fetch(SUPABASE_URL+"/rest/v1/site_settings?id=eq.1&select=season,music_url,anime_month_title,anime_month_cover,anime_month_link",{headers:{"apikey":SUPABASE_KEY}});
     const data=await res.json().catch(()=>[]);
     if(res.ok && data[0] && ["winter","spring","summer","autumn","none"].includes(data[0].season)) currentSeason=data[0].season;
-    if(res.ok && data[0] && data[0].music_url) setMusic(data[0].music_url); if(res.ok && data[0]) setAnimeMonth(data[0].anime_month_title,data[0].anime_month_cover,data[0].anime_month_link);
-  }catch(e){}
+    if(typeof setMusic==="function") setMusic(res.ok && data[0] ? data[0].music_url : null);
+    if(res.ok && data[0]) setAnimeMonth(data[0].anime_month_title,data[0].anime_month_cover,data[0].anime_month_link);
+  }catch(e){if(typeof setMusic==="function") setMusic(null);}
   markSeasonButtons(); startSeasonParticles();
 }
 document.querySelectorAll('[data-season]').forEach(btn=>btn.addEventListener('click',async()=>{
   const s=getSession();
   if(!s || s.email!==ADMIN_EMAIL){document.getElementById("settings-msg").textContent="Nur als Admin kannst du die Jahreszeit ändern.";return;}
-  const season=btn.dataset.season; document.getElementById("settings-msg").textContent="Jahreszeit wird gespeichert …";
+  const season=btn.dataset.season; const prevSeason=currentSeason; currentSeason=season; markSeasonButtons(); startSeasonParticles(); document.getElementById("settings-msg").textContent="Jahreszeit wird gespeichert …";
   try{
     const res=await fetch(SUPABASE_URL+"/rest/v1/site_settings?id=eq.1",{method:"PATCH",headers:{"apikey":SUPABASE_KEY,"Authorization":"Bearer "+s.access_token,"Content-Type":"application/json","Prefer":"return=representation"},body:JSON.stringify({season,updated_at:new Date().toISOString()})});
     const data=await res.json().catch(()=>[]);
     if(!res.ok || !data.length) throw new Error("Jahreszeit konnte nicht gespeichert werden.");
     currentSeason=season; markSeasonButtons(); startSeasonParticles(); document.getElementById("settings-msg").textContent="Jahreszeit gespeichert.";
-  }catch(e){document.getElementById("settings-msg").textContent=e.message||"Jahreszeit konnte nicht gespeichert werden.";}
+  }catch(e){currentSeason=prevSeason; markSeasonButtons(); startSeasonParticles(); document.getElementById("settings-msg").textContent=e.message||"Jahreszeit konnte nicht gespeichert werden.";}
 }));
+let seasonGen=0, seasonRaf=null;
+function stopSeasonParticles(){
+  seasonGen++;
+  if(seasonRaf) cancelAnimationFrame(seasonRaf);
+  seasonRaf=null;
+  const canvas=document.getElementById('season-canvas');
+  if(canvas){const ctx=canvas.getContext('2d');ctx.clearRect(0,0,canvas.width,canvas.height);canvas.style.display='none';}
+}
 function startSeasonParticles(){
   const canvas=document.getElementById('season-canvas'); if(!canvas) return;
+  const gen=++seasonGen;
+  if(seasonRaf) cancelAnimationFrame(seasonRaf);
+  seasonRaf=null;
+  const prefs=window.__fakefcPrefs||{season:true,strength:100};
+  if(!prefs.season||currentSeason==="none"){stopSeasonParticles();return;}
+  canvas.style.display='';
   const ctx=canvas.getContext('2d');
   const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let w,h,parts=[],raf=null;
-  function resize(){w=canvas.width=innerWidth;h=canvas.height=innerHeight;}
-  resize(); addEventListener('resize',resize);
-  const prefs=window.__fakefcPrefs||{season:true,strength:100}; if(!prefs.season||currentSeason==="none"){ctx.clearRect(0,0,w,h);if(window.__seasonRaf)cancelAnimationFrame(window.__seasonRaf);return;} const conf={winter:{n:Math.round(70*prefs.strength/100),color:"255,255,255",shape:"snow"},spring:{n:Math.round(55*prefs.strength/100),color:"255,183,213",shape:"petal"},summer:{n:Math.round(45*prefs.strength/100),color:"255,224,130",shape:"spark"},autumn:{n:Math.round(55*prefs.strength/100),color:"255,150,70",shape:"leaf"}}[currentSeason];
-  for(let i=0;i<conf.n;i++) parts.push({x:Math.random()*w,y:Math.random()*h,r:1.5+Math.random()*3.2,vy:.35+Math.random()*.9,vx:-.35+Math.random()*.7,rot:Math.random()*6.28,vr:-.02+Math.random()*.04,a:.35+Math.random()*.55});
+  const size={w:innerWidth,h:innerHeight};
+  canvas.width=size.w;canvas.height=size.h;
+  if(!window.__seasonResizeBound){window.__seasonResizeBound=true;addEventListener('resize',function(){const c=document.getElementById('season-canvas');if(c&&c.style.display!=='none'){c.width=innerWidth;c.height=innerHeight;}});}
+  const conf={winter:{n:Math.round(70*prefs.strength/100),color:"255,255,255",shape:"snow"},spring:{n:Math.round(55*prefs.strength/100),color:"255,183,213",shape:"petal"},summer:{n:Math.round(45*prefs.strength/100),color:"255,224,130",shape:"spark"},autumn:{n:Math.round(55*prefs.strength/100),color:"255,150,70",shape:"leaf"}}[currentSeason];
+  if(!conf){stopSeasonParticles();return;}
+  const parts=[];
+  for(let i=0;i<conf.n;i++) parts.push({x:Math.random()*size.w,y:Math.random()*size.h,r:1.5+Math.random()*3.2,vy:.35+Math.random()*.9,vx:-.35+Math.random()*.7,rot:Math.random()*6.28,vr:-.02+Math.random()*.04,a:.35+Math.random()*.55});
   function draw(){
+    if(gen!==seasonGen) return;
+    const w=canvas.width,h=canvas.height;
     ctx.clearRect(0,0,w,h);
     for(const p of parts){
       ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot);ctx.fillStyle=`rgba(${conf.color},${p.a})`;
@@ -1067,10 +1087,9 @@ function startSeasonParticles(){
       ctx.restore();
       if(!reduced){p.y+=p.vy;p.x+=p.vx+Math.sin(p.y/55)*.25;p.rot+=p.vr;if(p.y>h+12){p.y=-12;p.x=Math.random()*w;}if(p.x<-12)p.x=w+12;if(p.x>w+12)p.x=-12;}
     }
-    if(!reduced) raf=requestAnimationFrame(draw);
+    if(!reduced && gen===seasonGen) seasonRaf=requestAnimationFrame(draw);
   }
-  if(window.__seasonRaf) cancelAnimationFrame(window.__seasonRaf);
-  draw(); window.__seasonRaf=raf;
+  draw();
 }
 
 // Allgemeine Einstellungen fuer alle Besucher, im Browser gemerkt
@@ -1133,11 +1152,14 @@ loadSeason();
 // Galerie, Musik, Online-Zähler
 let galleryItems=[];
 function setMusic(url){
-  const player=document.getElementById('music-player'),note=document.getElementById('music-note'),input=document.getElementById('music-url');
+  const player=document.getElementById('music-player'),note=document.getElementById('music-note'),input=document.getElementById('music-url'),hint=document.getElementById('music-admin-hint');
+  const sess=(typeof getSession==="function")?getSession():null;
+  const admin=!!(sess&&sess.email===ADMIN_EMAIL);
   if(input && url) input.value=url;
-  if(url){player.src=url;player.hidden=false;note.hidden=true;}
-  else{player.removeAttribute('src');player.hidden=true;note.hidden=false;}
+  if(url){player.src=url;player.hidden=false;note.hidden=true;if(hint)hint.hidden=true;}
+  else{try{player.pause();}catch(e){} player.removeAttribute('src'); try{player.load();}catch(e){} player.hidden=true;note.hidden=false;if(hint)hint.hidden=!admin;}
 }
+document.getElementById('music-player').addEventListener('error',function(){setMusic(null);},true);
 async function loadGallery(){
   try{
     const res=await fetch(SUPABASE_URL+"/storage/v1/object/list/gallery",{method:"POST",headers:{"apikey":SUPABASE_KEY,"Content-Type":"application/json"},body:JSON.stringify({prefix:"",limit:100,sortBy:{column:"created_at",order:"desc"}})});
@@ -1264,7 +1286,7 @@ loadGallery();
     shiggyNote:{de:"Mein Lieblings-Pokémon.",en:"My favorite Pokémon."},
     galleryEmptyTitle:{de:"Noch keine Screenshots",en:"No screenshots yet"},
     galleryEmpty:{de:"Hier kommen bald meine Minecraft-Screenshots hin.",en:"My Minecraft screenshots will appear here soon."},
-    musicEmpty:{de:"Noch keine Musik hinterlegt.",en:"No music set yet."},
+    musicEmpty:{de:"♪ Noch keine Musik",en:"♪ No music yet"},
     statAnime:{de:"Anime insgesamt",en:"Anime in total"}, statDays:{de:"Tage geschaut",en:"Days watched"},
     statAvg:{de:"Ø Bewertung",en:"Average score"}, statManga:{de:"Manga-Kapitel",en:"Manga chapters"}
   };

@@ -813,11 +813,24 @@ close:"Close",
       meta:"FakeFC: anime, games and a Minecraft gallery."
     }
   };
-  var lang = "de";
-  try { lang = localStorage.getItem("fakefc-lang") === "en" ? "en" : "de"; } catch (e) {}
-  function apply(next) {
-    lang = next;
-    try { localStorage.setItem("fakefc-lang", lang); } catch (e) {}
+  var lang = "en";
+  try {
+    var savedLang = localStorage.getItem("fakefc-lang-manual");
+    if (savedLang === "de" || savedLang === "en") {
+      lang = savedLang;
+    } else {
+      var browserLang = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+      lang = browserLang.indexOf("de") === 0 ? "de" : "en";
+    }
+  } catch (e) {
+    var browserLangFallback = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+    lang = browserLangFallback.indexOf("de") === 0 ? "de" : "en";
+  }
+  function apply(next, saveManual) {
+    lang = next === "de" ? "de" : "en";
+    if (saveManual) {
+      try { localStorage.setItem("fakefc-lang-manual", lang); } catch (e) {}
+    }
     document.documentElement.lang = lang;
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var v = dict[lang][el.dataset.i18n];
@@ -853,9 +866,9 @@ close:"Close",
   });
   document.addEventListener("click",function(){langMenu.hidden=true;langBtn.setAttribute("aria-expanded","false");});
   document.querySelectorAll("[data-lang]").forEach(function(b){
-    b.addEventListener("click",function(){apply(b.dataset.lang);langMenu.hidden=true;});
+    b.addEventListener("click",function(){apply(b.dataset.lang,true);langMenu.hidden=true;});
   });
-  window.__fakefcSetLang=apply;
+  window.__fakefcSetLang=function(next){apply(next,true);};
   apply(lang);
 })();
 </script>

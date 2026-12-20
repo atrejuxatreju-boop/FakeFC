@@ -345,6 +345,14 @@ body.no-bg .bg img{display:none}
 .music-panel{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 .music-panel audio{flex:1;min-width:260px;accent-color:var(--blue)}
 .music-note{color:var(--muted);font-weight:700;margin:0}
+.song-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.song-row{display:flex;align-items:center;gap:16px;background:rgba(10,17,30,.88);border:1px solid var(--line);padding:14px 18px;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);transition:border-color .2s ease}
+.song-row:hover{border-color:var(--blue)}
+.song-num{color:var(--blue);font-weight:900;font-variant-numeric:tabular-nums}
+.song-name{font-weight:800;color:#fff;min-width:110px}
+.song-dur{color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums}
+.song-row audio{flex:1;min-width:200px;accent-color:var(--blue)}
+@media(max-width:640px){.song-row{flex-wrap:wrap}.song-row audio{flex-basis:100%}}
 .online-counter{text-align:center;color:var(--muted);font-weight:700;margin-top:26px;font-variant-numeric:tabular-nums}
 .online-counter strong{color:var(--blue)}
 .season-btn.none{grid-column:span 2}
@@ -658,9 +666,22 @@ h1{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,s
       </div>
       <div class="panel music-panel reveal">
         <audio id="music-player" controls preload="none" hidden></audio>
-        <p class="music-note" id="music-note" data-i18n="musicEmpty" data-text-key="musicEmpty">♪ Noch keine Musik</p>
+        <p class="music-note" id="music-note" data-i18n="musicEmpty" data-text-key="musicEmpty">♪ Meine eigenen Songs</p>
         <p class="music-note" id="music-admin-hint" data-i18n="musicAdminHint" hidden>Als Admin kannst du in den Einstellungen eine Audio-URL hinterlegen.</p>
       </div>
+      <ol class="song-list reveal">
+        <li class="song-row"><span class="song-num">01</span><span class="song-name">Fake Song 1</span><span class="song-dur">0:43</span><audio controls preload="none" src="https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/music/fake-song-1.mp3"></audio></li>
+        <li class="song-row"><span class="song-num">02</span><span class="song-name">Fake Song 2</span><span class="song-dur">1:12</span><audio controls preload="none" src="https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/music/fake-song-2.mp3"></audio></li>
+        <li class="song-row"><span class="song-num">03</span><span class="song-name">Fake Song 3</span><span class="song-dur">0:47</span><audio controls preload="none" src="https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/music/fake-song-3.mp3"></audio></li>
+        <li class="song-row"><span class="song-num">04</span><span class="song-name">Fake Song 4</span><span class="song-dur">0:48</span><audio controls preload="none" src="https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/music/fake-song-4.mp3"></audio></li>
+        <li class="song-row"><span class="song-num">05</span><span class="song-name">Fake Song 5</span><span class="song-dur">0:49</span><audio controls preload="none" src="https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/music/fake-song-5.mp3"></audio></li>
+        <li class="song-row"><span class="song-num">06</span><span class="song-name">Fake Song 6</span><span class="song-dur">0:27</span><audio controls preload="none" src="https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/music/fake-song-6.mp3"></audio></li>
+        <li class="song-row"><span class="song-num">07</span><span class="song-name">Fake Song 7</span><span class="song-dur">0:46</span><audio controls preload="none" src="https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/music/fake-song-7.mp3"></audio></li>
+        <li class="song-row"><span class="song-num">08</span><span class="song-name">Fake Song 8</span><span class="song-dur">0:20</span><audio controls preload="none" src="https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/music/fake-song-8.mp3"></audio></li>
+        <li class="song-row"><span class="song-num">09</span><span class="song-name">Fake Song 9</span><span class="song-dur">0:11</span><audio controls preload="none" src="https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/music/fake-song-9.mp3"></audio></li>
+        <li class="song-row"><span class="song-num">10</span><span class="song-name">Fake Song 10</span><span class="song-dur">0:32</span><audio controls preload="none" src="https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/music/fake-song-10.mp3"></audio></li>
+        <li class="song-row"><span class="song-num">11</span><span class="song-name">Fake Song 11</span><span class="song-dur">1:00</span><audio controls preload="none" src="https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/music/fake-song-11.mp3"></audio></li>
+      </ol>
     </section>
   </div>
 </main>
@@ -786,7 +807,7 @@ h1{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,s
   var dict = {
     de: {
       navIch:"Ich", monthTitle:"Anime des Monats", monthNote:"Mein Weihnachtsanime in diesem Monat.", monthAdminLabel:"Anime des Monats",
-      navGames:"Games", navGallery:"Galerie", navSocials:"Socials", navAnime:"Anime", navMusic:"Musik", animeTitle:"Anime", favCharLabel:"Favorite Character", favPokemonLabel:"Favorite Pokémon", favFemaleLabel:"Favorite Female Character", maomaoNote:"Aus The Apothecary Diaries.", settingsEditMode:"Text bearbeiten", socialDiscord:"Mein Discord-Server", galleryTitle:"Minecraft-Galerie", galleryUpload:"Screenshot hochladen", galleryEmptyTitle:"Noch keine Screenshots", galleryEmpty:"Hier kommen bald meine Minecraft-Screenshots hin.", musicTitle:"Musik", musicEmpty:"♪ Noch keine Musik", musicAdminHint:"Als Admin kannst du in den Einstellungen eine Audio-URL hinterlegen.", musicAdminLabel:"Musik-URL für den Player", musicSave:"Speichern", onlineSince:"Online:", seasonNone:"Keine Jahreszeit", narutoQuote:"„Ich gebe niemals auf.“", narutoNote:"Mein Lieblingscharakter.", shiggyNote:"Mein Lieblings-Pokémon.", factPlace:"Standort", gamesTitle:"Meine Games", settingsTitle:"Einstellungen", settingsLanguage:"Sprache", settingsTheme:"Farb-Theme", settingsBackground:"Hintergrundbild", settingsGlow:"Karten-Glow", settingsAnimations:"Animationen", settingsSeasonEffect:"Jahreszeiten-Effekt", settingsStrength:"Effekt-Stärke", settingsBgDark:"Hintergrund-Abdunklung", seasonLabel:"Jahreszeit für alle Besucher", seasonWinter:"Winter", seasonSpring:"Frühling", seasonSummer:"Sommer", seasonAutumn:"Herbst",
+      navGames:"Games", navGallery:"Galerie", navSocials:"Socials", navAnime:"Anime", navMusic:"Musik", animeTitle:"Anime", favCharLabel:"Favorite Character", favPokemonLabel:"Favorite Pokémon", favFemaleLabel:"Favorite Female Character", maomaoNote:"Aus The Apothecary Diaries.", settingsEditMode:"Text bearbeiten", socialDiscord:"Mein Discord-Server", galleryTitle:"Minecraft-Galerie", galleryUpload:"Screenshot hochladen", galleryEmptyTitle:"Noch keine Screenshots", galleryEmpty:"Hier kommen bald meine Minecraft-Screenshots hin.", musicTitle:"Musik", musicEmpty:"♪ Meine eigenen Songs", musicAdminHint:"Als Admin kannst du in den Einstellungen eine Audio-URL hinterlegen.", musicAdminLabel:"Musik-URL für den Player", musicSave:"Speichern", onlineSince:"Online:", seasonNone:"Keine Jahreszeit", narutoQuote:"„Ich gebe niemals auf.“", narutoNote:"Mein Lieblingscharakter.", shiggyNote:"Mein Lieblings-Pokémon.", factPlace:"Standort", gamesTitle:"Meine Games", settingsTitle:"Einstellungen", settingsLanguage:"Sprache", settingsTheme:"Farb-Theme", settingsBackground:"Hintergrundbild", settingsGlow:"Karten-Glow", settingsAnimations:"Animationen", settingsSeasonEffect:"Jahreszeiten-Effekt", settingsStrength:"Effekt-Stärke", settingsBgDark:"Hintergrund-Abdunklung", seasonLabel:"Jahreszeit für alle Besucher", seasonWinter:"Winter", seasonSpring:"Frühling", seasonSummer:"Sommer", seasonAutumn:"Herbst",
       statAnime:"Anime insgesamt", statDays:"Tage geschaut", statAvg:"Ø Bewertung", statManga:"Manga-Kapitel", aboutTitle:"Über mich",
       aboutP1:"Ich bin Atreju ~ FakeFC. FC steht für FakeCat (FC war ursprünglich ein Minecraft Duo Team bestehend aus mir, FakeFC und Cat_FC).",
       aboutP2:"Als Anime-Fan bin ich Atremaru, als Gamer FakeFC. Hier findest du meine Top-5-Anime, Games und meine Socials (und noch paar andere Sachen).",
@@ -800,7 +821,7 @@ close:"Schließen",
     },
     en: {
       navIch:"Me", monthTitle:"Anime of the month", monthNote:"My Christmas anime this month.", monthAdminLabel:"Anime of the month",
-      navGames:"Games", navGallery:"Gallery", navSocials:"Socials", navAnime:"Anime", navMusic:"Music", animeTitle:"Anime", favCharLabel:"Favorite Character", favPokemonLabel:"Favorite Pokémon", favFemaleLabel:"Favorite Female Character", maomaoNote:"From The Apothecary Diaries.", settingsEditMode:"Edit text mode", socialDiscord:"My Discord server", galleryTitle:"Minecraft Gallery", galleryUpload:"Upload screenshot", galleryEmptyTitle:"No screenshots yet", galleryEmpty:"My Minecraft screenshots will appear here soon.", musicTitle:"Music", musicEmpty:"♪ No music yet", musicAdminHint:"As admin, you can set an audio URL in the settings.", musicAdminLabel:"Music URL for the player", musicSave:"Save", onlineSince:"Online for", seasonNone:"No season", narutoQuote:"“I never give up.”", narutoNote:"My favorite character.", shiggyNote:"My favorite Pokémon.", factPlace:"Location", gamesTitle:"My Games", settingsTitle:"Settings", settingsLanguage:"Language", settingsTheme:"Color theme", settingsBackground:"Background image", settingsGlow:"Card glow", settingsAnimations:"Animations", settingsSeasonEffect:"Season effect", settingsStrength:"Effect strength", settingsBgDark:"Background dimming", seasonLabel:"Season for all visitors", seasonWinter:"Winter", seasonSpring:"Spring", seasonSummer:"Summer", seasonAutumn:"Autumn",
+      navGames:"Games", navGallery:"Gallery", navSocials:"Socials", navAnime:"Anime", navMusic:"Music", animeTitle:"Anime", favCharLabel:"Favorite Character", favPokemonLabel:"Favorite Pokémon", favFemaleLabel:"Favorite Female Character", maomaoNote:"From The Apothecary Diaries.", settingsEditMode:"Edit text mode", socialDiscord:"My Discord server", galleryTitle:"Minecraft Gallery", galleryUpload:"Upload screenshot", galleryEmptyTitle:"No screenshots yet", galleryEmpty:"My Minecraft screenshots will appear here soon.", musicTitle:"Music", musicEmpty:"♪ My own songs", musicAdminHint:"As admin, you can set an audio URL in the settings.", musicAdminLabel:"Music URL for the player", musicSave:"Save", onlineSince:"Online for", seasonNone:"No season", narutoQuote:"“I never give up.”", narutoNote:"My favorite character.", shiggyNote:"My favorite Pokémon.", factPlace:"Location", gamesTitle:"My Games", settingsTitle:"Settings", settingsLanguage:"Language", settingsTheme:"Color theme", settingsBackground:"Background image", settingsGlow:"Card glow", settingsAnimations:"Animations", settingsSeasonEffect:"Season effect", settingsStrength:"Effect strength", settingsBgDark:"Background dimming", seasonLabel:"Season for all visitors", seasonWinter:"Winter", seasonSpring:"Spring", seasonSummer:"Summer", seasonAutumn:"Autumn",
       statAnime:"Anime in total", statDays:"Days watched", statAvg:"Average score", statManga:"Manga chapters", aboutTitle:"About me",
       aboutP1:"I am Atreju ~ FakeFC. FC stands for FakeCat (FC was originally a Minecraft duo team consisting of me, FakeFC, and Cat_FC).",
       aboutP2:"As an anime fan I am Atremaru, as a gamer FakeFC. Here you will find my top 5 anime, games and my socials (and a few other things).",
@@ -1176,6 +1197,7 @@ function setMusic(url){
   else{try{player.pause();}catch(e){} player.removeAttribute('src'); try{player.load();}catch(e){} player.hidden=true;note.hidden=false;if(hint)hint.hidden=!admin;}
 }
 document.getElementById('music-player').addEventListener('error',function(){setMusic(null);},true);
+document.querySelectorAll('.song-row audio').forEach(function(a){a.addEventListener('play',function(){document.querySelectorAll('audio').forEach(function(o){if(o!==a)o.pause();});});});
 async function loadGallery(){
   try{
     const res=await fetch(SUPABASE_URL+"/storage/v1/object/list/gallery",{method:"POST",headers:{"apikey":SUPABASE_KEY,"Content-Type":"application/json"},body:JSON.stringify({prefix:"",limit:100,sortBy:{column:"created_at",order:"desc"}})});
@@ -1302,7 +1324,7 @@ loadGallery();
     shiggyNote:{de:"Mein Lieblings-Pokémon.",en:"My favorite Pokémon."},
     galleryEmptyTitle:{de:"Noch keine Screenshots",en:"No screenshots yet"},
     galleryEmpty:{de:"Hier kommen bald meine Minecraft-Screenshots hin.",en:"My Minecraft screenshots will appear here soon."},
-    musicEmpty:{de:"♪ Noch keine Musik",en:"♪ No music yet"},
+    musicEmpty:{de:"♪ Meine eigenen Songs",en:"♪ My own songs"},
     statAnime:{de:"Anime insgesamt",en:"Anime in total"}, statDays:{de:"Tage geschaut",en:"Days watched"},
     statAvg:{de:"Ø Bewertung",en:"Average score"}, statManga:{de:"Manga-Kapitel",en:"Manga chapters"}
   };

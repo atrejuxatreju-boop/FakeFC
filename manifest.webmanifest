@@ -1,0 +1,16 @@
+{
+  "name": "FakeFC",
+  "short_name": "FakeFC",
+  "description": "FakeFC: Anime, Games und Minecraft-Galerie.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#04070d",
+  "theme_color": "#27BEF5",
+  "icons": [
+    { "src": "https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "https://iokvptwzhzhhrehrzzzc.supabase.co/storage/v1/object/public/pwa/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
